@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173f3a"><meta name="description" content="Digitaal stappenplan huisvesting nieuwe statushouder">
+<link rel="manifest" href="manifest.webmanifest"><title>Stappenplan Statushouder</title>
+<style>
+:root{--ink:#193b37;--muted:#62736f;--bg:#f4f7f5;--card:#fff;--line:#dce6e1;--accent:#176b58;--soft:#e7f2ed;--warn:#fff5df}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#20332f;font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:var(--ink);color:white;padding:26px max(18px,calc((100% - 980px)/2)) 24px}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;opacity:.8}h1{font-size:clamp(25px,5vw,36px);line-height:1.1;margin:8px 0}header p{margin:0;color:#d8e7e1}
+main{max-width:980px;margin:auto;padding:18px}.summary{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}
+.big{font-size:28px;font-weight:750;color:var(--ink)}.muted{color:var(--muted);font-size:13px}.bar{height:9px;background:#e8eeeb;border-radius:20px;overflow:hidden;margin-top:9px}.bar span{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.tools input,.tools select{border:1px solid var(--line);border-radius:11px;padding:11px;background:white;font:inherit;min-width:0}.tools input{flex:1}
+.phase{background:white;border:1px solid var(--line);border-radius:16px;margin:12px 0;overflow:hidden}.phase summary{padding:16px;font-weight:700;color:var(--ink);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}.phase summary::-webkit-details-marker{display:none}.phase summary:after{content:"＋";color:var(--accent)}.phase[open] summary:after{content:"−"}
+.task{padding:14px 16px;border-top:1px solid #edf1ef;display:grid;grid-template-columns:24px 1fr;gap:11px}.task input{width:20px;height:20px;accent-color:var(--accent);margin-top:3px}.task.done .task-title{text-decoration:line-through;color:#75827e}.task-title{font-weight:600}.meta{font-size:12px;color:var(--muted);margin-top:4px}.note{font-size:13px;background:#f7faf8;padding:9px 11px;border-radius:9px;margin-top:8px;white-space:pre-line}.role{display:inline-block;border-radius:20px;padding:2px 8px;background:var(--soft);color:var(--ink);font-size:11px;margin-left:5px}
+.alert{background:var(--warn);border:1px solid #f0dfb6;border-radius:13px;padding:14px;margin:10px 0}.alert h3{font-size:15px;margin:0 0 5px}.alert p{margin:0;font-size:13px}
+footer{max-width:980px;margin:20px auto 40px;padding:0 18px;color:var(--muted);font-size:12px}
+button{border:1px solid var(--line);background:white;padding:9px 12px;border-radius:10px;font:inherit;cursor:pointer;color:var(--ink)}button.primary{background:var(--accent);color:white;border-color:var(--accent)}
+.smalllinks a{color:var(--accent);font-weight:600}
+@media(max-width:540px){main{padding:12px}.summary{padding:14px}.tools input{flex-basis:100%}header{padding:22px 18px}}
+</style></head><body>
+<header><div class="kicker">Krimpenerwaard · werkdocument</div><h1>Huisvesting nieuwe statushouder</h1><p>Digitaal stappenplan voor begeleider en statushouder</p></header>
+<main>
+<section class="summary"><div><div class="muted">Voortgang van alle taken</div><div class="big"><span id="done">0</span> / <span id="total">0</span></div><div class="bar"><span id="progress"></span></div><div class="muted" id="percent">0% afgerond</div></div><button id="reset">Wis vinkjes</button></section>
+<div class="tools"><input id="search" placeholder="Zoek een taak of onderwerp…" aria-label="Zoek taken"><select id="role"><option value="">Alle verantwoordelijken</option><option>Begeleider</option><option>Statushouder</option><option>Samen</option><option>Begeleider / cliënt / intermediair</option></select><select id="state"><option value="">Alle taken</option><option value="open">Nog open</option><option value="done">Afgerond</option></select></div>
+<div id="phases"></div>
+<section class="phase" style="margin-top:20px"><details><summary>Aandachtspunten huisvesting <span class="muted">5 controles</span></summary><div id="alerts"></div></details></section>
+<section class="phase"><details><summary>Handige rechtstreekse links</summary><div class="task"><div></div><div class="smalllinks"><a href="https://www.gezondverzekerd.nl/" target="_blank" rel="noopener">Gezondverzekerd</a> · <a href="https://www.gaslicht.com/" target="_blank" rel="noopener">Gaslicht.com</a> · <a href="https://www.oasen.nl/" target="_blank" rel="noopener">Oasen</a> · <a href="https://www.werk.nl/" target="_blank" rel="noopener">Werk.nl</a> · <a href="https://www.wonenindekrimpenerwaard.nl/" target="_blank" rel="noopener">Wonen in de Krimpenerwaard</a> · <a href="https://www.elkkinddoetmee.nl/" target="_blank" rel="noopener">Elk kind doet mee</a> · <a href="https://www.svb.nl/" target="_blank" rel="noopener">SVB</a> · <a href="https://www.belastingdienst.nl/toeslagen" target="_blank" rel="noopener">Mijn Toeslagen</a> · <a href="https://www.refugeehelp.nl/" target="_blank" rel="noopener">RefugeeHelp</a></div></div></details></section>
+<p class="muted">Voortgang wordt alleen in deze browser op dit apparaat bewaard. Er worden geen cliëntgegevens naar een server verstuurd. Gebruik dit overzicht niet om BSN’s, bankgegevens of andere gevoelige persoonsgegevens op te slaan.</p>
+</main><footer>Gebaseerd op het aangeleverde stappenplan (september 2026) en de aparte aandachtspuntenpagina. Controleer lokale procedures, formulieren en contactgegevens voordat aanvragen worden verstuurd.</footer>
+<script>
+let DATA;
+const KEY='statushouder-checklist-v1';
+let checked=JSON.parse(localStorage.getItem(KEY)||'{}');
+fetch('tasks.json').then(r=>r.json()).then(d=>{DATA=d;render()}).catch(()=>{document.getElementById('phases').textContent='De takenlijst kon niet worden geladen.'});
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function render(){
+ const root=document.getElementById('phases');root.innerHTML='';
+ let total=0,done=0;DATA.phases.forEach((p,pi)=>p.items.forEach((x,ti)=>{total++;if(checked[pi+'-'+ti])done++}));
+ document.getElementById('total').textContent=total;document.getElementById('done').textContent=done;
+ let pct=total?Math.round(done/total*100):0;document.getElementById('progress').style.width=pct+'%';document.getElementById('percent').textContent=pct+'% afgerond';
+ let q=document.getElementById('search').value.toLowerCase(),role=document.getElementById('role').value,state=document.getElementById('state').value;
+ DATA.phases.forEach((p,pi)=>{let rows=[];p.items.forEach((x,ti)=>{let id=pi+'-'+ti,yes=!!checked[id];let hay=x.join(' ').toLowerCase();if(q&&!hay.includes(q))return;if(role&&x[1]!==role)return;if(state==='open'&&yes||state==='done'&&!yes)return;rows.push(`<label class="task ${yes?'done':''}"><input type="checkbox" data-id="${id}" ${yes?'checked':''}><span><span class="task-title">${esc(x[0])}</span><span class="role">${esc(x[1])}</span><div class="meta">${esc(x[2])}</div>${x[3]?`<div class="note">${esc(x[3])}</div>`:''}</span></label>`)});if(rows.length){let el=document.createElement('details');el.className='phase';el.open=!!(q||role||state);el.innerHTML=`<summary>${esc(p.phase)} <span class="muted">${rows.length} taken zichtbaar</span></summary>${rows.join('')}`;root.appendChild(el)}});
+ document.querySelectorAll('[data-id]').forEach(el=>el.addEventListener('change',e=>{checked[e.target.dataset.id]=e.target.checked;localStorage.setItem(KEY,JSON.stringify(checked));render()}));
+ document.getElementById('alerts').innerHTML=DATA.alerts.map(a=>`<div class="alert"><h3>${esc(a[0])}</h3><p>${esc(a[1])}</p></div>`).join('');
+}
+['search','role','state'].forEach(id=>document.getElementById(id).addEventListener(id==='search'?'input':'change',render));
+document.getElementById('reset').addEventListener('click',()=>{if(confirm('Alle vinkjes op dit apparaat wissen?')){checked={};localStorage.removeItem(KEY);render()}});
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script></body></html>

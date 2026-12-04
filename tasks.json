@@ -1,0 +1,367 @@
+{
+  "phases": [
+    {
+      "phase": "1. Voorbereiding",
+      "items": [
+        [
+          "Beschikbare woning koppelen aan statushouder",
+          "Shirli",
+          "Direct na melding nieuwe woning",
+          ""
+        ],
+        [
+          "Beschikbare begeleider zoeken",
+          "Shirli",
+          "Zo snel mogelijk na het horen van de huisvestingsdatum",
+          ""
+        ],
+        [
+          "Overname bespreken met vertrekkende bewoner en overnameformulier invullen",
+          "Gea",
+          "Zo snel mogelijk na het horen van de huisvestingsdatum",
+          ""
+        ],
+        [
+          "Afspraak maken voor ondertekenen huurcontract en uitnodigingsbrief versturen",
+          "Shirli",
+          "Datum bekend waarop woning gereed is voor verhuur",
+          ""
+        ],
+        [
+          "Huisvestingsdossier opmaken",
+          "Gea",
+          "Week voorafgaand aan afspraak ondertekening huurcontract",
+          ""
+        ]
+      ]
+    },
+    {
+      "phase": "2. Huisvesting – in de woning",
+      "items": [
+        [
+          "Huurcontract tekenen in de woning (inclusief incassoformulier)",
+          "Statushouder",
+          "Tijdens de afspraak in de woning",
+          ""
+        ],
+        [
+          "Stoffering beoordelen (indien van toepassing)",
+          "Samen",
+          "Tijdens de afspraak in de woning",
+          "Controleer ook of er al laminaat of raamdecoratie aanwezig is. Leg precies vast wat er in de woning ligt."
+        ],
+        [
+          "Foto’s maken van alle meterstanden",
+          "Begeleider",
+          "Tijdens de afspraak in de woning",
+          ""
+        ],
+        [
+          "Brief voor naaste buren bezorgen",
+          "Statushouder",
+          "Tijdens de afspraak in de woning",
+          ""
+        ]
+      ]
+    },
+    {
+      "phase": "2. Huisvesting – op kantoor, met statushouder",
+      "items": [
+        [
+          "Machtigingsformulier digitaal of fysiek laten ondertekenen via de mobiel van de cliënt",
+          "Statushouder",
+          "Iedereen vanaf 16 jaar",
+          ""
+        ],
+        [
+          "Overnameformulier tekenen (indien van toepassing)",
+          "Statushouder",
+          "Tijdens de afspraak op kantoor",
+          ""
+        ],
+        [
+          "Aangifte formulier verhuizing invullen en samen met kopie verblijfs pas en kopie ondertekend huurcontract mailen",
+          "Begeleider",
+          "Na invullen",
+          "Verstuur versleuteld naar info@krimpenerwaard.nl. CC: statushouder zelf en schoonhoven@vluchtelingenwerk.nl"
+        ],
+        [
+          "Formulieren voor Sociale Zaken voorbereiden en versturen",
+          "Begeleider",
+          "Na invullen",
+          "Aanvragen genoemd in het formulier: OV-pas vanaf 12 jaar; participatie-uitkering; bijzondere bijstand voor stofferingkosten, inrichtingskosten, overbruggingskrediet en 1e verhuurnota. Mail versleuteld naar soza@krimpenerwaard.nl. CC: statushouder zelf en schoonhoven@vluchtelingenwerk.nl. Volgens het formulier: mail 1 OV-pas, mail 2 aanvraag uitkering, mail 3 bijzondere bijstand, mail 4 alle bijlagen."
+        ],
+        [
+          "Machtigingsformulier Belastingdienst ondertekenen",
+          "Samen",
+          "Tijdens afspraak",
+          "Hierna in dossier of rechtstreeks aan Gea geven."
+        ],
+        [
+          "Collectieve ziektekostenverzekering aanvragen (VGZ of Zorg en Zekerheid) via www.gezondverzekerd.nl",
+          "Samen",
+          "Tijdens/na afspraak",
+          ""
+        ],
+        [
+          "Energie vergelijken via Gaslicht.com en daarna spoedaanmelding via energieleverancier",
+          "Samen",
+          "Datum ingang is de datum van huisvesting",
+          "Vergelijk eerst aanbieders; meld daarna aan via de website van de gekozen leverancier."
+        ],
+        [
+          "Water aanvragen bij Oasen",
+          "Samen",
+          "Zo snel mogelijk na huisvesting",
+          ""
+        ],
+        [
+          "Internet aanvragen (eventueel tv/bellen)",
+          "Samen",
+          "Na huisvesting",
+          ""
+        ],
+        [
+          "Verzekering afsluiten en eventueel inboedelverzekering",
+          "Samen",
+          "Na huisvesting",
+          ""
+        ],
+        [
+          "Inrichten en opknappen van de woning bespreken",
+          "Samen",
+          "Na huisvesting",
+          ""
+        ],
+        [
+          "Flyer RefugeeHelp uitreiken",
+          "Samen",
+          "Tijdens afspraak",
+          ""
+        ],
+        [
+          "Infobrief huisvesting meegeven en nieuwe afspraak maken",
+          "Samen",
+          "Tijdens afspraak",
+          ""
+        ],
+        [
+          "Notities schrijven in VVS (overzicht van wat is aangevraagd en hoe de huisvesting ging)",
+          "Begeleider",
+          "Na afspraak",
+          ""
+        ],
+        [
+          "Datum huisvesting en adres vermelden in VVS",
+          "Begeleider",
+          "Na afspraak",
+          ""
+        ],
+        [
+          "Benodigde bijlagen uploaden in het VVS-dossier",
+          "Begeleider",
+          "Na afspraak",
+          ""
+        ]
+      ]
+    },
+    {
+      "phase": "3A. Na de verhuizing – eerste afspraak",
+      "items": [
+        [
+          "Vragen/opvolging bij afdeling Inkomen (ook UWV)",
+          "Samen",
+          "Eerste afspraak na huisvesting",
+          ""
+        ],
+        [
+          "Startdatum energiecontract controleren",
+          "Samen",
+          "Moet ingaan per datum huisvesting",
+          ""
+        ],
+        [
+          "Controleren of overige aanvragen goed zijn doorgekomen",
+          "Samen",
+          "Controleer water, internet, inboedelverzekering enzovoort",
+          ""
+        ],
+        [
+          "B12-formulier nasturen naar Sociale Zaken",
+          "Samen",
+          "Zo snel mogelijk na ontvangst B12-formulier",
+          "Mail naar soza@krimpenerwaard.nl. CC: statushouder zelf en schoonhoven@vluchtelingenwerk.nl"
+        ],
+        [
+          "DigiD-app downloaden en activeren (indien van toepassing)",
+          "Samen",
+          "Eerste afspraak na verhuizing",
+          ""
+        ],
+        [
+          "Adreswijziging bank doorgeven via ING",
+          "Samen",
+          "Eerste afspraak na verhuizing",
+          ""
+        ],
+        [
+          "Blauwe map met perforator meegeven",
+          "Begeleider",
+          "Eerste afspraak na verhuizing",
+          "Verwerk alle schriftelijke aanvragen in de map."
+        ]
+      ]
+    },
+    {
+      "phase": "3A. Na de verhuizing – tweede afspraak en verder",
+      "items": [
+        [
+          "Volwassenen inschrijven als werkzoekende bij UWV via werk.nl",
+          "Samen",
+          "Eerste afspraak na verhuizing",
+          "Stuur inschrijfbewijs naar soza@krimpenerwaard.nl. CC: statushouder zelf en schoonhoven@vluchtelingenwerk.nl"
+        ],
+        [
+          "Controleren of zorgverzekering is afgerond en daarna zorgtoeslag aanvragen",
+          "Samen",
+          "Na afronding zorgverzekering",
+          ""
+        ],
+        [
+          "Inschrijven bij huisarts en tandarts",
+          "Samen",
+          "Wanneer de zorgverzekering is geregeld",
+          ""
+        ],
+        [
+          "Alle volwassenen inschrijven bij Wonen in de Krimpenerwaard via wonenindekrimpenerwaard.nl",
+          "Samen",
+          "Tweede afspraak en verder",
+          ""
+        ],
+        [
+          "Kwijtschelding SVHW en RBG aanvragen",
+          "Samen",
+          "Als aanslag ontvangen is",
+          ""
+        ],
+        [
+          "Inkomsten- en uitgavenoverzicht maken",
+          "Samen",
+          "Als alle vaste lasten bekend zijn",
+          ""
+        ],
+        [
+          "Uitvaartverzekering bespreken",
+          "Begeleider",
+          "Tweede afspraak en verder",
+          ""
+        ],
+        [
+          "Kennismaken met buren bespreken",
+          "Samen",
+          "Tweede afspraak en verder",
+          ""
+        ],
+        [
+          "Huisbezoek inplannen",
+          "Samen",
+          "Tweede afspraak en verder",
+          "Niet alleen: altijd een collega meenemen."
+        ]
+      ]
+    },
+    {
+      "phase": "3B. Kinderen en scholing",
+      "items": [
+        [
+          "Kinderen van 4/5 jaar aanmelden bij reguliere basisschool",
+          "Begeleider",
+          "Eerste of tweede afspraak na verhuizing",
+          ""
+        ],
+        [
+          "Kinderen van 6 t/m 11 jaar aanmelden bij ISK De Ark, Bergambacht",
+          "Begeleider",
+          "Eerste of tweede afspraak na verhuizing",
+          "Via site ISK aanmeldformulier uitprinten en invullen; verblijfspassen meesturen; uittreksel BRP aanvragen en nasturen."
+        ],
+        [
+          "Kinderen van 12 t/m 17 jaar aanmelden bij ISK Meander Gouda",
+          "Begeleider",
+          "Eerste of tweede afspraak na verhuizing",
+          "Via site ISK aanmeldformulier uitprinten en invullen; verblijfspassen meesturen; uittreksel BRP aanvragen en nasturen."
+        ],
+        [
+          "Leerlingenvervoer aanvragen voor kinderen naar ISK Bergambacht (afstand meer dan 6 km)",
+          "Begeleider",
+          "Na aanmelding school en ontvangst inschrijfbewijs",
+          ""
+        ],
+        [
+          "Reiskosten aanvragen voor 09:00 uur voor kinderen naar ISK Gouda",
+          "Begeleider",
+          "Na aanmelding school en ontvangst inschrijfbewijs",
+          ""
+        ]
+      ]
+    },
+    {
+      "phase": "Overig – kinderen en gezin",
+      "items": [
+        [
+          "Kinderbijslag en kindgebonden budget aanvragen",
+          "Begeleider",
+          "Bij SVB en Mijn Toeslagen",
+          ""
+        ],
+        [
+          "Aanvragen doen voor schoolkosten, fiets, computer en kindpas via elkkinddoetmee.nl",
+          "Begeleider",
+          "Wanneer van toepassing",
+          ""
+        ],
+        [
+          "Sport/muziek aanvragen via Jeugdsportfonds respectievelijk Jeugdcultuurfonds",
+          "Begeleider / cliënt / intermediair",
+          "Wanneer aan de orde",
+          ""
+        ],
+        [
+          "Kinderen van 6 weken tot 2 jaar aanmelden voor een babygroep bij een kinderopvangorganisatie",
+          "Begeleider",
+          "Wanneer beide ouders naar inburgering gaan",
+          ""
+        ],
+        [
+          "Kinderen van 2–4 jaar VVE aanvragen bij CJG en aanmelden voor peuteropvang bij een kinderopvangorganisatie",
+          "Begeleider",
+          "Wanneer beide ouders naar inburgering gaan",
+          ""
+        ]
+      ]
+    }
+  ],
+  "alerts": [
+    [
+      "Werksituatie controleren",
+      "Vraag expliciet of de statushouder werkt of gestopt is met werken. Bij gestopt: vraag naar reden, ontslagbrief en laatste salarisstroken. Bij nog werkzaam: vraag naar arbeidscontract en laatste salarisstroken. Vermeld de uitkomst in de e-mail aan de gemeente."
+    ],
+    [
+      "Bankafschriften globaal doornemen",
+      "Controleer of er stortingen/overboekingen naar familie in het buitenland zijn of inkomsten worden ontvangen. Vermeld relevante bevindingen in de e-mail aan de gemeente, zoals het formulier aangeeft."
+    ],
+    [
+      "Stoffering en overname",
+      "Controleer of er al laminaat of raam-/raambekleding in de woning ligt. Stuur het overnameformulier expliciet mee in de e-mail met bijlagen naar de gemeente. Vermeld bij bijzondere bijstand onder stofferingkosten precies wat er in de woning ligt."
+    ],
+    [
+      "Energiecontract",
+      "Vergelijk eerst welke energieleverancier het goedkoopst is. Ga daarna naar de site van die energieleverancier om via spoedaanmelding energie aan te vragen."
+    ],
+    [
+      "E-mail 4 aan Sociale Zaken",
+      "Vraag in mail 4 naar Soza met alle bijlagen wie de MB’er wordt van de statushouder."
+    ]
+  ]
+}
