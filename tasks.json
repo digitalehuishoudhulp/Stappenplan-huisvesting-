@@ -1,367 +1,915 @@
 {
+  "appName": "Hulpmiddel Huisvestingsbegeleiding",
+  "version": "1.0",
   "phases": [
     {
-      "phase": "1. Voorbereiding",
+      "id": "voorbereiding",
+      "name": "1. Voorbereiding",
+      "intro": "Zodra bekend is dat er een woning beschikbaar komt.",
       "items": [
-        [
-          "Beschikbare woning koppelen aan statushouder",
-          "Shirli",
-          "Direct na melding nieuwe woning",
-          ""
-        ],
-        [
-          "Beschikbare begeleider zoeken",
-          "Shirli",
-          "Zo snel mogelijk na het horen van de huisvestingsdatum",
-          ""
-        ],
-        [
-          "Overname bespreken met vertrekkende bewoner en overnameformulier invullen",
-          "Gea",
-          "Zo snel mogelijk na het horen van de huisvestingsdatum",
-          ""
-        ],
-        [
-          "Afspraak maken voor ondertekenen huurcontract en uitnodigingsbrief versturen",
-          "Shirli",
-          "Datum bekend waarop woning gereed is voor verhuur",
-          ""
-        ],
-        [
-          "Huisvestingsdossier opmaken",
-          "Gea",
-          "Week voorafgaand aan afspraak ondertekening huurcontract",
-          ""
-        ]
+        {
+          "id": "v01",
+          "title": "Beschikbare woning koppelen aan de statushouder",
+          "owner": "Teamleider",
+          "when": "Direct na melding van een beschikbare woning",
+          "detail": "Controleer of de woning past bij de gezinssamenstelling en bekende omstandigheden. De definitieve toewijzing ligt bij de bevoegde instantie."
+        },
+        {
+          "id": "v02",
+          "title": "Maatschappelijk begeleider aanwijzen",
+          "owner": "Teamleider",
+          "when": "Zo snel mogelijk na bekend worden van de huisvestingsdatum",
+          "detail": "Leg vast wie eerste aanspreekpunt is en wie als achtervang kan helpen."
+        },
+        {
+          "id": "v03",
+          "title": "Juridische begeleiding bepalen",
+          "owner": "Teamleider",
+          "when": "Bij start van het dossier",
+          "detail": "Bepaal of er vragen zijn over verblijfsdocumenten, gezinshereniging, procedures of termijnen waarvoor de juridisch begeleider nodig is."
+        },
+        {
+          "id": "v04",
+          "title": "Eerste intake voorbereiden",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Voor de woningbezichtiging",
+          "detail": "Bespreek gezinssamenstelling, taal, tolkbehoefte, werk, inkomen, kinderen, zorgbehoeften, gezinshereniging en praktische aandachtspunten."
+        },
+        {
+          "id": "v05",
+          "title": "Overname met vertrekkende bewoner bespreken",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Zo snel mogelijk na bekend worden van de huisvestingsdatum",
+          "detail": "Bespreek welke bruikbare spullen eventueel gratis worden overgenomen. Betaal geen overnamevergoeding voor spullen die als gratis worden aangeboden. Leg afspraken vast op het overnameformulier."
+        },
+        {
+          "id": "v06",
+          "title": "Overnameformulier invullen",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Voor of tijdens de woningafspraak",
+          "detail": "Noteer precies welke spullen worden overgenomen. Voeg het formulier toe aan het dossier en stuur het mee wanneer dit in de lokale procedure wordt gevraagd."
+        },
+        {
+          "id": "v07",
+          "title": "Woningbezichtiging en huurcontractafspraak plannen",
+          "owner": "Teamleider / maatschappelijk begeleider",
+          "when": "Zodra bekend is wanneer de woning gereed is",
+          "detail": "Stem datum en tijd af met verhuurder en statushouder. Verstuur een begrijpelijke uitnodiging en regel zo nodig een tolk."
+        },
+        {
+          "id": "v08",
+          "title": "Huisvestingsdossier aanmaken",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Bij voorkeur in de week vóór de afspraak over het huurcontract",
+          "detail": "Gebruik het goedgekeurde dossiersysteem. Neem alleen noodzakelijke gegevens op en volg de privacy- en bewaartermijnen van de organisatie."
+        },
+        {
+          "id": "v09",
+          "title": "Huisvestingsdatum tijdig melden aan betrokken teams",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Volgens de lokale werkafspraak, in het aangeleverde document: circa twee weken vóór huisvesting",
+          "detail": "De aangeleverde gemeentelijke werkinstructie noemt een melding aan Sociale Zaken en Inburgering. Controleer vóór gebruik of deze termijn en contactroute nog actueel zijn."
+        },
+        {
+          "id": "v10",
+          "title": "Werksituatie expliciet bespreken",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Voor het indienen van inkomensaanvragen",
+          "detail": "Vraag of de statushouder werkt of recent is gestopt. Bij werk: vraag naar arbeidsovereenkomst en recente loonstroken. Bij beëindigd werk: bespreek reden, beëindigingsovereenkomst/ontslagbrief en loonstroken. Leg alleen noodzakelijke informatie vast."
+        },
+        {
+          "id": "v11",
+          "title": "Inkomens- en vermogenssituatie met cliënt doornemen",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Voor het indienen van inkomensaanvragen",
+          "detail": "Bespreek inkomsten, bank- en spaarrekeningen en eventuele online betaalrekeningen. De aangeleverde werkafspraak vraagt om bankafschriften van alle rekeningen over drie maanden. Verzamel of verstuur deze uitsluitend via de goedgekeurde beveiligde route; bewaar ze niet in deze app."
+        },
+        {
+          "id": "v12",
+          "title": "Leeftijd, AOW en bijzondere situaties controleren",
+          "owner": "Maatschappelijk begeleider / juridisch begeleider",
+          "when": "Voor de inkomensaanvraag",
+          "detail": "Bij AOW-leeftijd kan een andere route via de SVB (AIO) gelden. Bij jongeren onder 21 jaar, gezinshereniging, partner zonder verblijfsrecht of verblijf in tijdelijke/sloopwoning: laat de actuele regels door de inkomensconsulent beoordelen. Gebruik geen oude normbedragen."
+        },
+        {
+          "id": "v13",
+          "title": "Gezinshereniging en nareizigers in kaart brengen",
+          "owner": "Maatschappelijk begeleider + juridisch begeleider",
+          "when": "Bij start en zodra gezinsleden arriveren",
+          "detail": "Controleer welke gezinsleden al in Nederland zijn, welke documenten nog ontbreken en of de huidige woning groot genoeg is. Vraag zo nodig tijdig advies over een passende woning en de gevolgen voor aanvragen."
+        }
       ]
     },
     {
-      "phase": "2. Huisvesting – in de woning",
+      "id": "bezichtiging-contract",
+      "name": "2. Woning bekijken en contract tekenen",
+      "intro": "Tijdens de bezichtiging en de afspraak met verhuurder.",
       "items": [
-        [
-          "Huurcontract tekenen in de woning (inclusief incassoformulier)",
-          "Statushouder",
-          "Tijdens de afspraak in de woning",
-          ""
-        ],
-        [
-          "Stoffering beoordelen (indien van toepassing)",
-          "Samen",
-          "Tijdens de afspraak in de woning",
-          "Controleer ook of er al laminaat of raamdecoratie aanwezig is. Leg precies vast wat er in de woning ligt."
-        ],
-        [
-          "Foto’s maken van alle meterstanden",
-          "Begeleider",
-          "Tijdens de afspraak in de woning",
-          ""
-        ],
-        [
-          "Brief voor naaste buren bezorgen",
-          "Statushouder",
-          "Tijdens de afspraak in de woning",
-          ""
-        ]
+        {
+          "id": "b01",
+          "title": "Woning samen bekijken",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Op de afgesproken bezichtigingsdatum",
+          "detail": "Loop alle ruimtes na. Bespreek gebreken, aanwezige voorzieningen, verwarming, ventilatie, rookmelders, sleutels en eventuele inventaris."
+        },
+        {
+          "id": "b02",
+          "title": "Huurcontract controleren vóór ondertekening",
+          "owner": "Statushouder, met ondersteuning",
+          "when": "Vóór ondertekening",
+          "detail": "Controleer namen, adres, ingangsdatum, kale huur en servicekosten, betaalwijze, looptijd, borg, huisregels en afspraken over onderhoud. Bij onduidelijkheden eerst navraag doen; niet op basis van deze app juridisch adviseren."
+        },
+        {
+          "id": "b03",
+          "title": "Huurcontract en incassomachtiging ondertekenen",
+          "owner": "Statushouder",
+          "when": "Tijdens de contractafspraak",
+          "detail": "De statushouder ondertekent zelf. Leg uit waarvoor een incassomachtiging geldt en controleer of betaalgegevens juist zijn."
+        },
+        {
+          "id": "b04",
+          "title": "Stoffering en aanwezige vloer-/raambekleding vastleggen",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Tijdens de woningafspraak",
+          "detail": "Controleer onder meer laminaat, vloerbedekking, gordijnen en raamdecoratie. Noteer wat al aanwezig is en wat eventueel is overgenomen. Dit is van belang bij een aanvraag voor stoffering."
+        },
+        {
+          "id": "b05",
+          "title": "Foto’s maken van alle meterstanden",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Bij sleuteloverdracht / start bewoning",
+          "detail": "Fotografeer gas, elektriciteit en water waar meters aanwezig zijn. Noteer datum en meterstand. Bewaar de foto’s in het daarvoor bestemde cliëntdossier, niet in deze checklist-app."
+        },
+        {
+          "id": "b06",
+          "title": "Brief voor directe buren meegeven of bezorgen",
+          "owner": "Statushouder",
+          "when": "Rond de verhuizing",
+          "detail": "Gebruik de voorbeeldbrief uit het team of maak samen een korte kennismakingsbrief."
+        },
+        {
+          "id": "b07",
+          "title": "Overnameformulier laten ondertekenen",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Tijdens de afspraak, indien van toepassing",
+          "detail": "Controleer dat alleen de daadwerkelijk overgenomen spullen op het formulier staan."
+        },
+        {
+          "id": "b08",
+          "title": "Machtigingsformulier laten ondertekenen indien nodig",
+          "owner": "Statushouder",
+          "when": "Tijdens de afspraak",
+          "detail": "De aangeleverde lokale checklist noemt ondertekening door personen vanaf 16 jaar. Controleer of dit nog de juiste lokale werkwijze is en waarvoor de machtiging precies geldt."
+        },
+        {
+          "id": "b09",
+          "title": "Verhuis- en BRP-formulier voorbereiden",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Zo snel mogelijk rond de contractondertekening",
+          "detail": "Gebruik de actuele gemeentelijke instructie. De aangeleverde werkinstructie vraagt om een kopie van het verblijfsdocument en het ondertekende huurcontract. Verstuur persoonsgegevens alleen via een beveiligde, goedgekeurde route."
+        },
+        {
+          "id": "b10",
+          "title": "Huur- en overnameafspraken in dossier vastleggen",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Direct na de afspraak",
+          "detail": "Noteer datum contract, ingangsdatum huur, sleuteloverdracht, bijzonderheden en welke documenten nog ontbreken."
+        }
       ]
     },
     {
-      "phase": "2. Huisvesting – op kantoor, met statushouder",
+      "id": "aanvragen",
+      "name": "3. Aanvragen en bewijsstukken",
+      "intro": "Maak complete aanvragen; controleer altijd de actuele formulieren en lokale voorwaarden.",
       "items": [
-        [
-          "Machtigingsformulier digitaal of fysiek laten ondertekenen via de mobiel van de cliënt",
-          "Statushouder",
-          "Iedereen vanaf 16 jaar",
-          ""
-        ],
-        [
-          "Overnameformulier tekenen (indien van toepassing)",
-          "Statushouder",
-          "Tijdens de afspraak op kantoor",
-          ""
-        ],
-        [
-          "Aangifte formulier verhuizing invullen en samen met kopie verblijfs pas en kopie ondertekend huurcontract mailen",
-          "Begeleider",
-          "Na invullen",
-          "Verstuur versleuteld naar info@krimpenerwaard.nl. CC: statushouder zelf en schoonhoven@vluchtelingenwerk.nl"
-        ],
-        [
-          "Formulieren voor Sociale Zaken voorbereiden en versturen",
-          "Begeleider",
-          "Na invullen",
-          "Aanvragen genoemd in het formulier: OV-pas vanaf 12 jaar; participatie-uitkering; bijzondere bijstand voor stofferingkosten, inrichtingskosten, overbruggingskrediet en 1e verhuurnota. Mail versleuteld naar soza@krimpenerwaard.nl. CC: statushouder zelf en schoonhoven@vluchtelingenwerk.nl. Volgens het formulier: mail 1 OV-pas, mail 2 aanvraag uitkering, mail 3 bijzondere bijstand, mail 4 alle bijlagen."
-        ],
-        [
-          "Machtigingsformulier Belastingdienst ondertekenen",
-          "Samen",
-          "Tijdens afspraak",
-          "Hierna in dossier of rechtstreeks aan Gea geven."
-        ],
-        [
-          "Collectieve ziektekostenverzekering aanvragen (VGZ of Zorg en Zekerheid) via www.gezondverzekerd.nl",
-          "Samen",
-          "Tijdens/na afspraak",
-          ""
-        ],
-        [
-          "Energie vergelijken via Gaslicht.com en daarna spoedaanmelding via energieleverancier",
-          "Samen",
-          "Datum ingang is de datum van huisvesting",
-          "Vergelijk eerst aanbieders; meld daarna aan via de website van de gekozen leverancier."
-        ],
-        [
-          "Water aanvragen bij Oasen",
-          "Samen",
-          "Zo snel mogelijk na huisvesting",
-          ""
-        ],
-        [
-          "Internet aanvragen (eventueel tv/bellen)",
-          "Samen",
-          "Na huisvesting",
-          ""
-        ],
-        [
-          "Verzekering afsluiten en eventueel inboedelverzekering",
-          "Samen",
-          "Na huisvesting",
-          ""
-        ],
-        [
-          "Inrichten en opknappen van de woning bespreken",
-          "Samen",
-          "Na huisvesting",
-          ""
-        ],
-        [
-          "Flyer RefugeeHelp uitreiken",
-          "Samen",
-          "Tijdens afspraak",
-          ""
-        ],
-        [
-          "Infobrief huisvesting meegeven en nieuwe afspraak maken",
-          "Samen",
-          "Tijdens afspraak",
-          ""
-        ],
-        [
-          "Notities schrijven in VVS (overzicht van wat is aangevraagd en hoe de huisvesting ging)",
-          "Begeleider",
-          "Na afspraak",
-          ""
-        ],
-        [
-          "Datum huisvesting en adres vermelden in VVS",
-          "Begeleider",
-          "Na afspraak",
-          ""
-        ],
-        [
-          "Benodigde bijlagen uploaden in het VVS-dossier",
-          "Begeleider",
-          "Na afspraak",
-          ""
-        ]
+        {
+          "id": "a01",
+          "title": "Aanvraag algemene bijstand voorbereiden",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Zo snel mogelijk vanaf de juiste aanvraagdatum",
+          "detail": "De ingangsdatum is belangrijk: RefugeeHelp vermeldt dat bijstand in beginsel ingaat vanaf de aanvraagdatum. Controleer eerst of WW, AIO of een andere uitkering voorrang heeft."
+        },
+        {
+          "id": "a02",
+          "title": "Meedoenregeling / participatieregeling controleren",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Samen met de inkomensaanvraag",
+          "detail": "De aangeleverde lokale werkinstructie noemt de Meedoenregeling. Controleer of de regeling nog bestaat, de naam en de voorwaarden."
+        },
+        {
+          "id": "a03",
+          "title": "Gratis OV-pas of vervoersregeling controleren",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Bij de start van huisvesting, als van toepassing",
+          "detail": "De aangeleverde checklist noemt een OV-pas vanaf 12 jaar. Controleer actuele leeftijdsgrens, beschikbaarheid, doelgroep en aanvraagroute."
+        },
+        {
+          "id": "a04",
+          "title": "Bijzondere bijstand voor eerste huur en administratiekosten bespreken",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Vóór of direct rond de start van de huur",
+          "detail": "De aangeleverde werkafspraak noemt eerste huur, administratiekosten en eventuele woonvergunning. Dit is geen automatisch recht; vraag de gemeente om een individuele beoordeling."
+        },
+        {
+          "id": "a05",
+          "title": "Waarborgsom / borg bespreken",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Vóór betaling van de borg",
+          "detail": "De aangeleverde lokale instructie noemt bijzondere bijstand als lening. Vraag vooraf naar voorwaarden, terugbetaling en bewijsstukken."
+        },
+        {
+          "id": "a06",
+          "title": "Inrichtingskosten / inrichtingskrediet aanvragen indien nodig",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Zo snel mogelijk na woningtoewijzing",
+          "detail": "RefugeeHelp geeft aan dat gemeenten vaak een lening voor inrichting bieden, maar bedragen en voorwaarden verschillen. Bespreek noodzaak en terugbetaling vóór ondertekening van de lening."
+        },
+        {
+          "id": "a07",
+          "title": "Stofferingskosten aanvragen indien nodig",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Na beoordeling van wat al in de woning aanwezig is",
+          "detail": "Beschrijf welke stoffering nodig is en wat al aanwezig of overgenomen is. De aangeleverde lokale instructie beschrijft stoffering als een aparte beoordeling; check de huidige beleidsregels."
+        },
+        {
+          "id": "a08",
+          "title": "Overbruggingsuitkering/-krediet bespreken",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Bij verhuizing uit COA-opvang en onvoldoende middelen",
+          "detail": "De aangeleverde lokale instructie noemt een tijdelijke overbrugging en rechtstreekse betaling van bepaalde kosten. De hoogte, voorwaarden en benaming zijn lokaal en kunnen wijzigen. Geen voorbeeldbedragen gebruiken."
+        },
+        {
+          "id": "a09",
+          "title": "Verhuis- en dubbele huurkosten bespreken",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Als er dubbele woonlasten of extra verhuiskosten ontstaan",
+          "detail": "De aangeleverde instructie noemt bijzondere bijstand bij verhuizing uit tijdelijke/sloopwoning. Laat noodzakelijkheid en actuele voorwaarden vooraf beoordelen."
+        },
+        {
+          "id": "a10",
+          "title": "Formulieren en bijlagen compleet controleren",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Vóór verzending",
+          "detail": "De lokale werkinstructie waarschuwt dat onvolledige aanvragen in herstel kunnen worden gezet. Gebruik de bewijsstukkenlijst in deze app en noteer ontbrekende stukken."
+        },
+        {
+          "id": "a11",
+          "title": "Aanvragen in afzonderlijke e-mails/portalen indienen volgens actuele lokale route",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Na akkoord en volledigheidscontrole",
+          "detail": "In het aangeleverde document staat een volgorde met aparte berichten voor OV, algemene bijstand, bijzondere bijstand en bijlagen. Controleer of deze werkwijze nog geldt. Verstuur nooit onbeveiligd gevoelige documenten."
+        },
+        {
+          "id": "a12",
+          "title": "Status van iedere aanvraag registreren",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Direct na verzending",
+          "detail": "Gebruik het onderdeel ‘Aanvragen volgen’ om aanvraagdatum, status, verwachte reactie en controledatum bij te houden."
+        },
+        {
+          "id": "a13",
+          "title": "Beschikking controleren en met cliënt bespreken",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Zodra een besluit binnenkomt",
+          "detail": "Controleer soort besluit, ingangsdatum, bedrag, voorwaarden, terugbetalingsafspraken en bezwaar-/reactietermijn. Bij twijfel juridisch begeleider of gespecialiseerde hulp inschakelen."
+        },
+        {
+          "id": "a14",
+          "title": "Ontbrekende stukken of herstelverzoek opvolgen",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Direct na ontvangst van een verzoek",
+          "detail": "Noteer uiterste reactiedatum en lever alleen de gevraagde stukken aan via de aangegeven beveiligde route."
+        }
       ]
     },
     {
-      "phase": "3A. Na de verhuizing – eerste afspraak",
+      "id": "dossierstukken",
+      "name": "4. Bewijsstukken voor aanvragen",
+      "intro": "Vink alleen aan wat voor deze situatie gevraagd of nodig is. Sla de documenten zelf niet in deze app op.",
       "items": [
-        [
-          "Vragen/opvolging bij afdeling Inkomen (ook UWV)",
-          "Samen",
-          "Eerste afspraak na huisvesting",
-          ""
-        ],
-        [
-          "Startdatum energiecontract controleren",
-          "Samen",
-          "Moet ingaan per datum huisvesting",
-          ""
-        ],
-        [
-          "Controleren of overige aanvragen goed zijn doorgekomen",
-          "Samen",
-          "Controleer water, internet, inboedelverzekering enzovoort",
-          ""
-        ],
-        [
-          "B12-formulier nasturen naar Sociale Zaken",
-          "Samen",
-          "Zo snel mogelijk na ontvangst B12-formulier",
-          "Mail naar soza@krimpenerwaard.nl. CC: statushouder zelf en schoonhoven@vluchtelingenwerk.nl"
-        ],
-        [
-          "DigiD-app downloaden en activeren (indien van toepassing)",
-          "Samen",
-          "Eerste afspraak na verhuizing",
-          ""
-        ],
-        [
-          "Adreswijziging bank doorgeven via ING",
-          "Samen",
-          "Eerste afspraak na verhuizing",
-          ""
-        ],
-        [
-          "Blauwe map met perforator meegeven",
-          "Begeleider",
-          "Eerste afspraak na verhuizing",
-          "Verwerk alle schriftelijke aanvragen in de map."
-        ]
+        {
+          "id": "d01",
+          "title": "Geldig verblijfsdocument",
+          "owner": "Statushouder",
+          "when": "Bij dossieropbouw",
+          "detail": "Als de verblijfskaart nog niet is ontvangen: volgens de aangeleverde instructie de IND-beschikking en een paspoort of legitimatiebewijs uit het land van herkomst / W-document controleren."
+        },
+        {
+          "id": "d02",
+          "title": "Inkomensverklaring of inkomensgegevens COA",
+          "owner": "Statushouder / maatschappelijk begeleider",
+          "when": "Bij inkomensaanvraag",
+          "detail": "De aangeleverde instructie zegt dat deze via het cliëntportaal wordt gedownload. Controleer de actuele manier en periode."
+        },
+        {
+          "id": "d03",
+          "title": "B12-formulier COA",
+          "owner": "Statushouder / maatschappelijk begeleider",
+          "when": "Bij vertrek uit COA-opvang of zodra beschikbaar",
+          "detail": "Controleer de einddatum van het leefgeld. De aangeleverde instructie waarschuwt dat de ingevulde einddatum soms niet klopt; laat deze zo nodig met COA/inkomensconsulent controleren."
+        },
+        {
+          "id": "d04",
+          "title": "GZA-pas / zorggegevens COA indien gevraagd",
+          "owner": "Statushouder",
+          "when": "Bij dossieropbouw",
+          "detail": "De aangeleverde bewijsstukkenlijst noemt een kopie van de GZA-pas."
+        },
+        {
+          "id": "d05",
+          "title": "Ondertekend huurcontract",
+          "owner": "Statushouder",
+          "when": "Na ondertekening",
+          "detail": "Bewaar een kopie in het formele cliëntdossier."
+        },
+        {
+          "id": "d06",
+          "title": "Eerste huurnota of betaalbewijs",
+          "owner": "Statushouder",
+          "when": "Bij aanvraag eerste huur / bijzondere bijstand",
+          "detail": "Alleen meesturen als dit voor de aanvraag nodig is."
+        },
+        {
+          "id": "d07",
+          "title": "Overnameformulier woning indien van toepassing",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Bij overname van spullen",
+          "detail": "Controleer of het formulier is ondertekend en de overgenomen items duidelijk vermeldt."
+        },
+        {
+          "id": "d08",
+          "title": "Bankpas en bankafschriften van betaal- en spaarrekeningen",
+          "owner": "Statushouder",
+          "when": "Als dit voor inkomens-/vermogensbeoordeling wordt gevraagd",
+          "detail": "De aangeleverde instructie noemt afschriften van de laatste drie maanden van alle gezinsleden. Dit zijn zeer gevoelige gegevens: niet in de app opslaan en alleen beveiligd delen."
+        },
+        {
+          "id": "d09",
+          "title": "Bewijs van recent geopende bankrekening",
+          "owner": "Statushouder",
+          "when": "Als rekening korter dan drie maanden bestaat",
+          "detail": "Volgens de aangeleverde instructie: afschriften vanaf openingsdatum en bewijs van opening/rekeningnummer, indien gevraagd."
+        },
+        {
+          "id": "d10",
+          "title": "Overzicht online betaalrekeningen zoals PayPal",
+          "owner": "Statushouder",
+          "when": "Als dit van toepassing is en wordt gevraagd",
+          "detail": "De aangeleverde instructie noemt een mutatieoverzicht over drie maanden met tenaamstelling en saldo. Niet in deze app bewaren."
+        },
+        {
+          "id": "d11",
+          "title": "Arbeidsovereenkomst en recente loonstroken",
+          "owner": "Statushouder",
+          "when": "Bij werk of inkomen uit arbeid",
+          "detail": "De aangeleverde instructie noemt de laatste drie loonstroken."
+        },
+        {
+          "id": "d12",
+          "title": "Ontslag- of beëindigingsbewijs en gegevens WW-aanvraag",
+          "owner": "Statushouder",
+          "when": "Als werk is beëindigd of WW wordt aangevraagd",
+          "detail": "Voeg, indien gevraagd, de aanvraagbevestiging of beschikking van UWV en specificaties toe."
+        },
+        {
+          "id": "d13",
+          "title": "Bewijs van eventuele dwangsom of COA-maatregel",
+          "owner": "Statushouder",
+          "when": "Alleen indien van toepassing",
+          "detail": "De aangeleverde instructie noemt een beschikking en bewijs van ontvangst van een dwangsom en een COA-brief bij een maatregel over leefgeld."
+        },
+        {
+          "id": "d14",
+          "title": "Documenten van partner en minderjarige kinderen",
+          "owner": "Statushouder / maatschappelijk begeleider",
+          "when": "Bij gezinsaanvraag of gezinshereniging",
+          "detail": "Controleer per gezinslid welke verblijfs-, identiteits-, inkomens- en bankdocumenten gevraagd worden. Deel geen documenten zonder passende grondslag en beveiligde route."
+        }
       ]
     },
     {
-      "phase": "3A. Na de verhuizing – tweede afspraak en verder",
+      "id": "dag-verhuizing",
+      "name": "5. Verhuizen en eerste dagen",
+      "intro": "Praktische stappen rond de verhuisdatum en sleuteloverdracht.",
       "items": [
-        [
-          "Volwassenen inschrijven als werkzoekende bij UWV via werk.nl",
-          "Samen",
-          "Eerste afspraak na verhuizing",
-          "Stuur inschrijfbewijs naar soza@krimpenerwaard.nl. CC: statushouder zelf en schoonhoven@vluchtelingenwerk.nl"
-        ],
-        [
-          "Controleren of zorgverzekering is afgerond en daarna zorgtoeslag aanvragen",
-          "Samen",
-          "Na afronding zorgverzekering",
-          ""
-        ],
-        [
-          "Inschrijven bij huisarts en tandarts",
-          "Samen",
-          "Wanneer de zorgverzekering is geregeld",
-          ""
-        ],
-        [
-          "Alle volwassenen inschrijven bij Wonen in de Krimpenerwaard via wonenindekrimpenerwaard.nl",
-          "Samen",
-          "Tweede afspraak en verder",
-          ""
-        ],
-        [
-          "Kwijtschelding SVHW en RBG aanvragen",
-          "Samen",
-          "Als aanslag ontvangen is",
-          ""
-        ],
-        [
-          "Inkomsten- en uitgavenoverzicht maken",
-          "Samen",
-          "Als alle vaste lasten bekend zijn",
-          ""
-        ],
-        [
-          "Uitvaartverzekering bespreken",
-          "Begeleider",
-          "Tweede afspraak en verder",
-          ""
-        ],
-        [
-          "Kennismaken met buren bespreken",
-          "Samen",
-          "Tweede afspraak en verder",
-          ""
-        ],
-        [
-          "Huisbezoek inplannen",
-          "Samen",
-          "Tweede afspraak en verder",
-          "Niet alleen: altijd een collega meenemen."
-        ]
+        {
+          "id": "m01",
+          "title": "Vertrek uit COA-opvang melden en afspraak maken",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Volgens RefugeeHelp: één dag vóór vertrek uit de opvang",
+          "detail": "De statushouder neemt contact op met COA of gebruikt My COA om het vertrek te melden. Volg de actuele instructie van COA."
+        },
+        {
+          "id": "m02",
+          "title": "Inschrijving / adreswijziging BRP regelen",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Zo snel mogelijk; RefugeeHelp noemt vanaf 4 weken vóór verhuizing tot uiterlijk 5 dagen erna",
+          "detail": "Benodigd zijn doorgaans een geldig identiteitsbewijs en bewijs van de nieuwe woning, zoals het ondertekende huurcontract. Controleer de procedure bij de nieuwe gemeente."
+        },
+        {
+          "id": "m03",
+          "title": "Energiecontract laten ingaan op de juiste datum",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Voor of op de ingangsdatum van de huur",
+          "detail": "Controleer of gas en elektriciteit in de huur zijn inbegrepen. Vergelijk zo nodig aanbieders en vraag een passend contract aan. De lokale checklist noemt een startdatum gelijk aan de huisvestingsdatum."
+        },
+        {
+          "id": "m04",
+          "title": "Waterleverancier regelen en meterstand doorgeven",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Rond sleuteloverdracht",
+          "detail": "Controleer welke waterleverancier op het adres levert; die keuze is adresgebonden. Maak een foto van de watermeter op de verhuisdag. In de lokale checklist staat Oasen als route; controleer de leverancier voor het adres."
+        },
+        {
+          "id": "m05",
+          "title": "Internet, televisie en telefoon regelen",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Rond de verhuizing",
+          "detail": "Controleer of aansluiting of abonnement al aanwezig is en geef het nieuwe adres tijdig door. Vergelijk kosten en looptijd."
+        },
+        {
+          "id": "m06",
+          "title": "Inboedelverzekering bespreken en zo nodig afsluiten",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Bij start bewoning",
+          "detail": "Een inboedelverzekering is verstandig maar voorwaarden en dekking verschillen. Bespreek ook aansprakelijkheidsverzekering; dit is geen verplichte verzekering voor iedere situatie."
+        },
+        {
+          "id": "m07",
+          "title": "Zorgverzekering controleren en zo nodig aanvragen",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Rond start zelfstandig wonen",
+          "detail": "Controleer of de COA-dekking eindigt en vanaf wanneer een Nederlandse zorgverzekering nodig is. De lokale checklist noemt een collectieve keuze via Gezondverzekerd; controleer huidige deelname en voorwaarden. De cliënt kiest zelf."
+        },
+        {
+          "id": "m08",
+          "title": "Huurbetaling en automatische incasso controleren",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Vóór de eerste vervaldatum",
+          "detail": "Leg uit dat huur doorgaans vooraf wordt betaald. Noteer bedrag, betaaldatum en rekening. Controleer of de eerste huur al rechtstreeks is betaald vanuit een toegekende regeling."
+        },
+        {
+          "id": "m09",
+          "title": "DigiD-app installeren en activeren indien nodig",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Eerste afspraak na verhuizing",
+          "detail": "De statushouder houdt zelf de DigiD-inloggegevens en pincode. De begeleider vraagt of noteert deze nooit."
+        },
+        {
+          "id": "m10",
+          "title": "Adres bij bank en particuliere organisaties wijzigen",
+          "owner": "Statushouder",
+          "when": "Na verwerking van BRP",
+          "detail": "Bank, internetprovider, energieleverancier, waterbedrijf en verzekeraars krijgen adreswijzigingen niet altijd automatisch. De statushouder geeft deze zelf door."
+        },
+        {
+          "id": "m11",
+          "title": "COA B12-formulier nasturen wanneer ontvangen",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Zo snel mogelijk na ontvangst",
+          "detail": "Controleer dat de einddatum klopt. De aangeleverde lokale route noemt verzending aan Sociale Zaken met kopie aan cliënt en VluchtelingenWerk. Gebruik alleen de actuele beveiligde route."
+        },
+        {
+          "id": "m12",
+          "title": "Blauwe map met geordende papieren meegeven",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Eerste afspraak na verhuizing",
+          "detail": "Orden beschikkingen, contracten, aanvraagbewijzen, meterstanden en belangrijke contactgegevens. Bewaar originelen veilig."
+        },
+        {
+          "id": "m13",
+          "title": "RefugeeHelp-flyer en begrijpelijke infobrief meegeven",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Tijdens de eerste afspraak",
+          "detail": "Bespreek welke stappen de statushouder zelf uitvoert en waarbij ondersteuning beschikbaar is."
+        },
+        {
+          "id": "m14",
+          "title": "Nieuwe vervolgafspraak plannen",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Aan het einde van iedere afspraak",
+          "detail": "Schrijf datum, tijd, doel en mee te nemen stukken op in de eigen agenda van de cliënt en in het goedgekeurde dossier."
+        },
+        {
+          "id": "m15",
+          "title": "Huisvestingsgegevens en verslag in VVS verwerken",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Na de afspraak",
+          "detail": "Noteer huisvestingsdatum, adres, wat is aangevraagd, wat nog openstaat en welke documenten zijn toegevoegd. Gebruik uitsluitend het officiële VVS-dossier."
+        }
       ]
     },
     {
-      "phase": "3B. Kinderen en scholing",
+      "id": "nazorg",
+      "name": "6. Nazorg en vaste lasten",
+      "intro": "Controleer in de weken na de verhuizing of alle zaken echt zijn afgerond.",
       "items": [
-        [
-          "Kinderen van 4/5 jaar aanmelden bij reguliere basisschool",
-          "Begeleider",
-          "Eerste of tweede afspraak na verhuizing",
-          ""
-        ],
-        [
-          "Kinderen van 6 t/m 11 jaar aanmelden bij ISK De Ark, Bergambacht",
-          "Begeleider",
-          "Eerste of tweede afspraak na verhuizing",
-          "Via site ISK aanmeldformulier uitprinten en invullen; verblijfspassen meesturen; uittreksel BRP aanvragen en nasturen."
-        ],
-        [
-          "Kinderen van 12 t/m 17 jaar aanmelden bij ISK Meander Gouda",
-          "Begeleider",
-          "Eerste of tweede afspraak na verhuizing",
-          "Via site ISK aanmeldformulier uitprinten en invullen; verblijfspassen meesturen; uittreksel BRP aanvragen en nasturen."
-        ],
-        [
-          "Leerlingenvervoer aanvragen voor kinderen naar ISK Bergambacht (afstand meer dan 6 km)",
-          "Begeleider",
-          "Na aanmelding school en ontvangst inschrijfbewijs",
-          ""
-        ],
-        [
-          "Reiskosten aanvragen voor 09:00 uur voor kinderen naar ISK Gouda",
-          "Begeleider",
-          "Na aanmelding school en ontvangst inschrijfbewijs",
-          ""
-        ]
+        {
+          "id": "n01",
+          "title": "Ontvangst van aanvragen controleren",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Na verzending en daarna op afgesproken controledatum",
+          "detail": "Controleer ontvangstbevestigingen, zaaknummers en of er nog gegevens nodig zijn. De aangeleverde werkinstructie noemt eigen doorlooptijden, maar deze zijn geen algemene wettelijke garanties."
+        },
+        {
+          "id": "n02",
+          "title": "Inkomenssituatie en juiste uitkeringsroute opvolgen",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "Eerste en volgende afspraken",
+          "detail": "Controleer of algemene bijstand, WW of AIO van toepassing is en of de aanvraag volledig is. RefugeeHelp waarschuwt dat bijstand in beginsel vanaf aanvraagdatum wordt toegekend; vraag daarom tijdig advies."
+        },
+        {
+          "id": "n03",
+          "title": "Bij volwassenen werkzoekendenregistratie bij UWV controleren",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Na verhuizing, als dit voor de route of uitkering nodig is",
+          "detail": "De aangeleverde lokale checklist noemt registratie via werk.nl. Controleer de actuele verplichting en stuur alleen een bewijs als de behandelende instantie erom vraagt."
+        },
+        {
+          "id": "n04",
+          "title": "Huurtoeslag controleren en aanvragen indien passend",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Zodra adres en huur zichtbaar zijn in Mijn Toeslagen",
+          "detail": "Controleer voorwaarden, inkomen, vermogen, leeftijd en huishoudsituatie. Geef wijzigingen snel door om terugbetaling of te lage toeslag te voorkomen."
+        },
+        {
+          "id": "n05",
+          "title": "Zorgtoeslag controleren en aanvragen indien passend",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Nadat zorgverzekering is geregeld",
+          "detail": "Controleer voorwaarden en geschat jaarinkomen via Mijn Toeslagen. Wijzigingen in inkomen direct doorgeven."
+        },
+        {
+          "id": "n06",
+          "title": "Huisarts, tandarts en apotheek zoeken of adres wijzigen",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Zodra zorgverzekering is geregeld",
+          "detail": "Bij verhuizing naar een andere plaats kan een nieuwe huisarts of apotheek nodig zijn. Vraag zo nodig medische gegevens over te dragen via de zorgverlener."
+        },
+        {
+          "id": "n07",
+          "title": "Inschrijven bij woningzoekendenplatform indien van toepassing",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Tijdens de vervolgafspraken",
+          "detail": "De aangeleverde lokale checklist noemt Wonen in de Krimpenerwaard voor alle volwassenen. Controleer of inschrijving, kosten en voorwaarden nog actueel zijn."
+        },
+        {
+          "id": "n08",
+          "title": "Aanslagen gemeentelijke belastingen en waterschapsbelasting controleren",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Wanneer aanslagen binnenkomen",
+          "detail": "Controleer welke organisatie de aanslag verstuurt en of kwijtschelding mogelijk is. SVHW en RBG zijn genoemd in het aangeleverde document; dit verschilt per adres en belastingsoort."
+        },
+        {
+          "id": "n09",
+          "title": "Inkomsten- en uitgavenoverzicht maken",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Zodra vaste lasten bekend zijn",
+          "detail": "Neem huur, energie, water, verzekeringen, telefoon/internet, vervoer, aflossingen en toeslagen mee. Bespreek welke incasso’s op welke datum plaatsvinden."
+        },
+        {
+          "id": "n10",
+          "title": "Uitvaartverzekering en andere vrijwillige verzekeringen bespreken",
+          "owner": "Maatschappelijk begeleider + statushouder",
+          "when": "In een vervolggesprek, zonder druk",
+          "detail": "Geef neutrale uitleg over kosten en voorwaarden. De cliënt beslist zelf; koop of sluit niets namens de cliënt af zonder expliciete toestemming."
+        },
+        {
+          "id": "n11",
+          "title": "Kennismaken met buren en huisregels bespreken",
+          "owner": "Statushouder + maatschappelijk begeleider",
+          "when": "Na het betrekken van de woning",
+          "detail": "Bespreek afval, geluid, gemeenschappelijke ruimten, contact bij overlast en hoe je buren kunt aanspreken."
+        },
+        {
+          "id": "n12",
+          "title": "Huisbezoek inplannen met collega",
+          "owner": "Maatschappelijk begeleider",
+          "when": "Na de eerste afspraken",
+          "detail": "De aangeleverde checklist zegt: ga niet alleen, neem altijd een collega mee. Volg de actuele veiligheidsafspraken van de organisatie."
+        },
+        {
+          "id": "n13",
+          "title": "Onderhouds- of huurproblemen bespreken en juiste hulp verwijzen",
+          "owner": "Maatschappelijk begeleider / juridisch begeleider",
+          "when": "Wanneer een probleem ontstaat",
+          "detail": "Leg gebreken schriftelijk vast en neem contact op met verhuurder. Bij geschillen kan informatie van de Huurcommissie of Woonbond helpen; schakel juridische hulp in waar nodig."
+        }
       ]
     },
     {
-      "phase": "Overig – kinderen en gezin",
+      "id": "kinderen",
+      "name": "7. Kinderen, school en gezin",
+      "intro": "Stem onderwijs, vervoer en opvang af op leeftijd en situatie. De locaties hieronder komen uit de aangeleverde lokale checklist; controleer de actuele route.",
       "items": [
-        [
-          "Kinderbijslag en kindgebonden budget aanvragen",
-          "Begeleider",
-          "Bij SVB en Mijn Toeslagen",
-          ""
-        ],
-        [
-          "Aanvragen doen voor schoolkosten, fiets, computer en kindpas via elkkinddoetmee.nl",
-          "Begeleider",
-          "Wanneer van toepassing",
-          ""
-        ],
-        [
-          "Sport/muziek aanvragen via Jeugdsportfonds respectievelijk Jeugdcultuurfonds",
-          "Begeleider / cliënt / intermediair",
-          "Wanneer aan de orde",
-          ""
-        ],
-        [
-          "Kinderen van 6 weken tot 2 jaar aanmelden voor een babygroep bij een kinderopvangorganisatie",
-          "Begeleider",
-          "Wanneer beide ouders naar inburgering gaan",
-          ""
-        ],
-        [
-          "Kinderen van 2–4 jaar VVE aanvragen bij CJG en aanmelden voor peuteropvang bij een kinderopvangorganisatie",
-          "Begeleider",
-          "Wanneer beide ouders naar inburgering gaan",
-          ""
-        ]
+        {
+          "id": "k01",
+          "title": "Kinderen van 4–5 jaar aanmelden bij een basisschool",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Eerste of tweede afspraak na verhuizing",
+          "detail": "Neem contact op met een reguliere basisschool in de buurt en vraag naar de actuele aanmeldprocedure."
+        },
+        {
+          "id": "k02",
+          "title": "Kinderen van 6–11 jaar aanmelden bij ISK Bergambacht / De Ark",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Eerste of tweede afspraak na verhuizing",
+          "detail": "De school vermeldt een aanmeldformulier voor de ISK. Het aangeleverde stappenplan noemt verblijfspassen meesturen en BRP-uittreksel nasturen. Controleer rechtstreeks bij school wat nu nodig is."
+        },
+        {
+          "id": "k03",
+          "title": "Jongeren van 12–17 jaar aanmelden bij ISK Gouda",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Eerste of tweede afspraak na verhuizing",
+          "detail": "De aangeleverde checklist noemt ISK Meander/Gouda. Controleer de actuele naam, locatie, intake en aanmeldroute rechtstreeks bij ISK Gouda."
+        },
+        {
+          "id": "k04",
+          "title": "Leerlingenvervoer of reiskosten bespreken",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Na schoolaanmelding en ontvangst inschrijfbewijs",
+          "detail": "De aangeleverde checklist noemt vervoer naar Bergambacht bij afstand boven 6 km en reiskosten naar Gouda vóór 09.00 uur. Dit zijn lokale werkafspraken: controleer actuele criteria en aanvraagformulieren."
+        },
+        {
+          "id": "k05",
+          "title": "Kinderbijslag aanvragen of controleren",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Zodra de gegevens van het kind en de ouder bekend zijn",
+          "detail": "Controleer de aanvraagroute en voorwaarden bij de SVB."
+        },
+        {
+          "id": "k06",
+          "title": "Kindgebonden budget controleren",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Na verwerking van kinderbijslag / inkomensgegevens",
+          "detail": "Controleer via Mijn Toeslagen of er recht bestaat en of de gegevens juist zijn."
+        },
+        {
+          "id": "k07",
+          "title": "Ondersteuning voor schoolkosten, fiets, computer of kindpas onderzoeken",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Wanneer nodig",
+          "detail": "De aangeleverde checklist noemt Elk Kind Doet Mee. Controleer de huidige regeling, doelgroep en lokale uitvoerder."
+        },
+        {
+          "id": "k08",
+          "title": "Sport- en cultuuraanbod voor kinderen bespreken",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Wanneer ouders dit wensen of kosten een drempel zijn",
+          "detail": "Onderzoek het Jeugdfonds Sport & Cultuur of een lokale regeling. De aanvraag loopt vaak via een intermediair."
+        },
+        {
+          "id": "k09",
+          "title": "Kinderopvang voor kinderen van 6 weken tot 2 jaar bespreken",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Als ouders deelnemen aan inburgering, werk of opleiding",
+          "detail": "De aangeleverde checklist noemt een babygroep bij een kinderopvangorganisatie. Controleer beschikbaarheid, kosten, kinderopvangtoeslag en eventuele gemeentelijke ondersteuning."
+        },
+        {
+          "id": "k10",
+          "title": "VVE en peuteropvang voor kinderen van 2–4 jaar bespreken",
+          "owner": "Maatschappelijk begeleider + ouders",
+          "when": "Wanneer dit past bij de ontwikkeling of opvangbehoefte",
+          "detail": "De aangeleverde checklist noemt VVE via het CJG en peuteropvang. Vraag het lokale jeugd-/gezinsloket naar de actuele route."
+        },
+        {
+          "id": "k11",
+          "title": "School, opvang en vervoer informeren over verhuizing",
+          "owner": "Ouders + maatschappelijk begeleider",
+          "when": "Rond de verhuisdatum",
+          "detail": "Geef het nieuwe adres en contactgegevens door. Controleer of leerlingenvervoer, opvang en andere voorzieningen op het nieuwe adres blijven gelden."
+        }
       ]
     }
   ],
   "alerts": [
-    [
-      "Werksituatie controleren",
-      "Vraag expliciet of de statushouder werkt of gestopt is met werken. Bij gestopt: vraag naar reden, ontslagbrief en laatste salarisstroken. Bij nog werkzaam: vraag naar arbeidscontract en laatste salarisstroken. Vermeld de uitkomst in de e-mail aan de gemeente."
+    {
+      "title": "Werk en inkomen zorgvuldig uitvragen",
+      "text": "Vraag of iemand werkt of recent is gestopt. Verzamel contract, loonstroken of beëindigingsbewijs alleen als dit voor de aanvraag nodig is. De cliënt blijft eigenaar van de gegevens."
+    },
+    {
+      "title": "Bankafschriften zijn zeer privacygevoelig",
+      "text": "De aangeleverde instructie noemt bank- en spaarafschriften en online betaalrekeningen over drie maanden. Bewaar deze nooit in de app of op een privételefoon. Gebruik alleen de goedgekeurde beveiligde dossier- en mailroute."
+    },
+    {
+      "title": "Stoffering en overname vastleggen",
+      "text": "Controleer vloerbedekking, laminaat, raamdecoratie en andere aanwezige spullen. Noteer wat blijft en wat gratis wordt overgenomen. Dit kan gevolgen hebben voor de hoogte of noodzaak van een aanvraag."
+    },
+    {
+      "title": "Energie en water tijdig regelen",
+      "text": "Controleer of gas/stroom en water in de huur zijn inbegrepen. Noteer meterstanden met foto op de verhuisdag. De waterleverancier hoort bij het adres; controleer dit voordat je een aanvraag doet."
+    },
+    {
+      "title": "Geen oude normbedragen of termijnen overnemen",
+      "text": "Het aangeleverde gemeentelijke document bevat voorbeelden en beleidsbedragen uit 2026. Deze zijn niet als actuele bedragen in de app opgenomen. Laat voorwaarden, bedragen en doorlooptijden altijd bevestigen."
+    },
+    {
+      "title": "Beveiligd mailen en rolverdeling",
+      "text": "De lokale werkinstructie noemt versleutelde berichten aan administratieve mailboxen. Controleer de actuele ontvangers en gebruik uitsluitend goedgekeurde beveiligde communicatie. De teamleider bewaakt de verdeling; begeleiders voeren de acties met de cliënt uit."
+    },
+    {
+      "title": "Huisbezoek niet alleen",
+      "text": "De aangeleverde checklist vermeldt om altijd een collega mee te nemen bij een huisbezoek. Volg daarnaast de actuele veiligheidsafspraken van de organisatie."
+    }
+  ],
+  "documents": [
+    "Geldig verblijfsdocument; als de kaart ontbreekt: IND-beschikking en geldig identiteitsbewijs volgens aanvraagroute",
+    "Inkomensverklaring of inkomensgegevens COA indien gevraagd",
+    "B12-formulier COA indien van toepassing; einddatum leefgeld controleren",
+    "GZA-pas indien gevraagd",
+    "Ondertekend huurcontract",
+    "Eerste huurnota of betaalbewijs indien gevraagd",
+    "Overnameformulier woning indien van toepassing",
+    "Bankpas en afschriften van betaal- en spaarrekeningen over de gevraagde periode indien gevraagd",
+    "Bewijs openingsdatum en afschriften bij een rekening die korter bestaat dan de gevraagde periode",
+    "Overzicht van online betaalrekeningen zoals PayPal indien gevraagd",
+    "Arbeidsovereenkomst en recente loonstroken indien van toepassing",
+    "Ontslag-/beëindigingsbewijs, WW-aanvraag of UWV-beschikking indien van toepassing",
+    "Bewijs van dwangsom of COA-maatregel indien van toepassing",
+    "Documenten van partner en minderjarige kinderen indien gevraagd",
+    "BRP-uittreksel of bewijs van inschrijving indien vereist voor een specifieke aanvraag"
+  ],
+  "requests": [
+    "Algemene bijstand / inkomensaanvraag",
+    "WW of AIO - juiste uitkeringsroute controleren",
+    "Meedoenregeling / participatieregeling",
+    "OV-pas of vervoersregeling",
+    "Eerste huur en administratiekosten",
+    "Waarborgsom / borg",
+    "Inrichtingskosten / inrichtingskrediet",
+    "Stofferingskosten",
+    "Overbruggingsuitkering of -krediet",
+    "Verhuis- en dubbele huurkosten",
+    "Zorgverzekering / collectieve verzekering",
+    "Huurtoeslag",
+    "Zorgtoeslag",
+    "Kwijtschelding gemeentelijke belastingen / waterschapsbelasting",
+    "Kinderbijslag en kindgebonden budget",
+    "School-, sport- of cultuurondersteuning"
+  ],
+  "links": [
+    {
+      "group": "RefugeeHelp - basisinformatie",
+      "items": [
+        {
+          "label": "Zo krijg je een huis - stappenplan",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100254-het-coa-koppelt-je-aan-een-gemeente"
+        },
+        {
+          "label": "De gemeente biedt je een huis aan",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100255-je-gemeente-biedt-je-een-huis-aan"
+        },
+        {
+          "label": "Dit regel je zodra je een woning hebt gekregen",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100004-dit-moet-je-regelen-als-je-een-huis-hebt-gekregen-van-de-gemeente"
+        },
+        {
+          "label": "Verhuizen vanuit de opvang naar je huis",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100005-je-verhuist-vanuit-de-opvang-naar-je-huis"
+        },
+        {
+          "label": "Dit regel je bij een eigen huurhuis",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100047-dit-moet-je-regelen-als-je-een-eigen-huis-huurt-of-koopt"
+        },
+        {
+          "label": "Wie moet je informeren als je verhuist?",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100765-wie-moet-je-informeren-als-je-verhuist"
+        },
+        {
+          "label": "Hoe vind en huur je een huis?",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100553-hoe-vind-en-huur-je-een-huis-in-nederland"
+        },
+        {
+          "label": "Bijstandsuitkering aanvragen",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100118-een-bijstandsuitkering-aanvragen-met-een-verblijfsvergunning-asiel"
+        },
+        {
+          "label": "Huurtoeslag aanvragen",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100267-zo-vraag-je-een-huurtoeslag-aan-om-je-huurhuis-te-betalen"
+        },
+        {
+          "label": "Voorwaarden gezinshereniging (nareis)",
+          "url": "https://www.refugeehelp.nl/nl/status-holder/article/100020-voorwaarden-voor-gezinshereniging-asiel-nareis-in-nederland"
+        }
+      ]
+    },
+    {
+      "group": "Aanvragen en administratie",
+      "items": [
+        {
+          "label": "DigiD",
+          "url": "https://www.digid.nl/"
+        },
+        {
+          "label": "Mijn Toeslagen",
+          "url": "https://www.mijntoeslagen.nl/"
+        },
+        {
+          "label": "SVB - kinderbijslag",
+          "url": "https://www.svb.nl/nl/kinderbijslag"
+        },
+        {
+          "label": "UWV / Werk.nl",
+          "url": "https://www.werk.nl/"
+        },
+        {
+          "label": "Gezondverzekerd",
+          "url": "https://www.gezondverzekerd.nl/"
+        },
+        {
+          "label": "Lokaal woningzoekendenplatform",
+          "url": "https://www.wonenindekrimpenerwaard.nl/"
+        },
+        {
+          "label": "Elk kind doet mee",
+          "url": "https://www.elkkinddoetmee.nl/"
+        },
+        {
+          "label": "Jeugdfonds Sport & Cultuur",
+          "url": "https://jeugdfondssportencultuur.nl/"
+        }
+      ]
+    },
+    {
+      "group": "Woning en vaste lasten",
+      "items": [
+        {
+          "label": "Energie vergelijken - Gaslicht.com",
+          "url": "https://www.gaslicht.com/"
+        },
+        {
+          "label": "Oasen - drinkwater",
+          "url": "https://www.oasen.nl/"
+        },
+        {
+          "label": "Vewin - zoek waterbedrijf per adres",
+          "url": "https://www.vewin.nl/"
+        },
+        {
+          "label": "Vergelijk internet en televisie - Independer",
+          "url": "https://www.independer.nl/"
+        },
+        {
+          "label": "Huurcommissie",
+          "url": "https://www.huurcommissie.nl/"
+        },
+        {
+          "label": "Woonbond",
+          "url": "https://www.woonbond.nl/"
+        },
+        {
+          "label": "SVHW - belastingen en kwijtschelding",
+          "url": "https://www.svhw.nl/"
+        },
+        {
+          "label": "RBG - belastingen en kwijtschelding",
+          "url": "https://www.rbg.nl/"
+        }
+      ]
+    },
+    {
+      "group": "School en kinderen - lokale werkroutes",
+      "items": [
+        {
+          "label": "CBS De Ark - ISK Bergambacht en aanmelden",
+          "url": "https://www.cbs-deark.nl/Ouders/Aanmelden/ISK-Bergambacht"
+        },
+        {
+          "label": "ISK Gouda - informatie en aanmelden",
+          "url": "https://www.iskgouda.nl/"
+        }
+      ]
+    }
+  ],
+  "localWorkflow": {
+    "title": "Lokale contactgegevens uit het aangeleverde werkdocument",
+    "notice": "Deze gegevens zijn overgenomen uit een werkinstructie van september 2026. Controleer vóór ieder gebruik of mailboxen, ontvangers en werkwijze nog actueel zijn. Gebruik alleen versleutelde of anderszins goedgekeurde verzending voor persoonsgegevens.",
+    "contacts": [
+      {
+        "label": "Verhuis-/BRP-documenten (zoals vermeld in het werkdocument)",
+        "email": "info@krimpenerwaard.nl"
+      },
+      {
+        "label": "Sociale Zaken (zoals vermeld in het werkdocument)",
+        "email": "soza@krimpenerwaard.nl"
+      },
+      {
+        "label": "VluchtelingenWerk - lokaal team (zoals vermeld in het werkdocument)",
+        "email": "schoonhoven@vluchtelingenwerk.nl"
+      }
     ],
-    [
-      "Bankafschriften globaal doornemen",
-      "Controleer of er stortingen/overboekingen naar familie in het buitenland zijn of inkomsten worden ontvangen. Vermeld relevante bevindingen in de e-mail aan de gemeente, zoals het formulier aangeeft."
-    ],
-    [
-      "Stoffering en overname",
-      "Controleer of er al laminaat of raam-/raambekleding in de woning ligt. Stuur het overnameformulier expliciet mee in de e-mail met bijlagen naar de gemeente. Vermeld bij bijzondere bijstand onder stofferingkosten precies wat er in de woning ligt."
-    ],
-    [
-      "Energiecontract",
-      "Vergelijk eerst welke energieleverancier het goedkoopst is. Ga daarna naar de site van die energieleverancier om via spoedaanmelding energie aan te vragen."
-    ],
-    [
-      "E-mail 4 aan Sociale Zaken",
-      "Vraag in mail 4 naar Soza met alle bijlagen wie de MB’er wordt van de statushouder."
+    "sequence": [
+      "Bericht 1: OV-pas of vervoersregeling, indien van toepassing.",
+      "Bericht 2: aanvraag algemene bijstand / inkomensregeling.",
+      "Bericht 3: aanvraag bijzondere bijstand met de relevante kostenposten.",
+      "Bericht 4: alle gevraagde bewijsstukken en bijlagen; vermeld volgens het werkdocument ook wie de maatschappelijk begeleider is. Controleer de actuele lokale werkafspraak voordat je deze volgorde gebruikt."
     ]
+  },
+  "policyNotes": [
+    "De aangeleverde werkafspraak bevat gemeentelijke beleidsregels en bedragen uit 2026. Er zijn geen vaste bedragen of gegarandeerde toekenningen in deze app opgenomen.",
+    "De lokale werkinstructie noemt een mogelijke lening voor waarborgsom en inrichting, mogelijke vergoeding voor stoffering en een overbruggingsregeling. De bevoegde inkomensconsulent beoordeelt of iets wordt toegekend en of het een gift of lening is.",
+    "Bij overname van gratis spullen kunnen de benodigde inrichtings- of stofferingkosten lager worden beoordeeld. Leg de feitelijke situatie zorgvuldig vast.",
+    "Voor sloopwoningen, tijdelijke huisvesting, dubbele huur, gezinshereniging en jongeren onder 21 jaar gelden mogelijk afwijkende regels. Laat dit vooraf individueel beoordelen.",
+    "Het aangeleverde document noemt lokale streeftermijnen van 3–5 werkdagen, 2 weken en 4 weken. Dit zijn geen algemene wettelijke beslistermijnen; controleer actuele termijnen en wettelijke beslistermijnen bij de behandelende instantie."
   ]
 }
